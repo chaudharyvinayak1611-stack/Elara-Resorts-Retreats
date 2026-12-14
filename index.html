@@ -1,0 +1,1206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elara Resorts & Retreats</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --green: #203b34;
+    --gold: #c5a16a;
+    --cream: #f5f1e8;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background: var(--cream);
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVIGATION */
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px #0000000c;
+}
+
+.logo {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    letter-spacing: 4px;
+}
+
+.logo small {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.nav-btn {
+    background: var(--green);
+    color: white;
+    padding: 12px 18px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    background:
+    linear-gradient(90deg, rgba(12,29,23,.78), rgba(12,29,23,.15)),
+    url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=2000&q=85')
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #dfc49a;
+    font-style: italic;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #172b26;
+    padding: 15px 25px;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-dark {
+    background: var(--green);
+    color: white;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 85px 9%;
+}
+
+.section-title {
+    font-size: 43px;
+    color: var(--green);
+    margin-bottom: 20px;
+}
+
+.section-description {
+    max-width: 650px;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* ABOUT */
+
+.about {
+    text-align: center;
+    background: var(--cream);
+}
+
+.about .section-description {
+    margin: auto;
+}
+
+.values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.value {
+    padding: 25px;
+    background: white;
+}
+
+.value h3 {
+    color: var(--green);
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+
+.value p {
+    color: #777;
+    font-size: 12px;
+}
+
+/* DESTINATIONS */
+
+.destinations {
+    background: white;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.destination {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+    color: white;
+}
+
+.destination img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.destination:hover img {
+    transform: scale(1.07);
+}
+
+.destination-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: linear-gradient(transparent, #000c);
+}
+
+.destination-info h3 {
+    font-size: 25px;
+}
+
+/* EXPERIENCES */
+
+.experiences {
+    background: var(--green);
+    color: white;
+    text-align: center;
+}
+
+.experiences .section-title {
+    color: white;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.experience-card {
+    padding: 25px 15px;
+    border: 1px solid #ffffff35;
+}
+
+.experience-card h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.experience-card p {
+    font-size: 12px;
+    color: #ddd;
+}
+
+/* CAREERS */
+
+.careers {
+    background: var(--cream);
+}
+
+.career-banner {
+    margin-top: 35px;
+    min-height: 300px;
+    background:
+    linear-gradient(90deg, #132b23c9, #132b2360),
+    url('https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?auto=format&fit=crop&w=1600&q=85')
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 45px;
+    color: white;
+}
+
+.career-banner h2 {
+    font-size: 42px;
+}
+
+.career-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 40px 0 60px;
+}
+
+.benefit {
+    background: white;
+    padding: 25px;
+}
+
+.benefit h3 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.benefit p {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* JOB LISTINGS */
+
+.jobs-heading {
+    margin-bottom: 25px;
+}
+
+.job-filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.job-filters input,
+.job-filters select {
+    padding: 13px;
+    border: 1px solid #ddd;
+    background: white;
+    width: 100%;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.job-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 22px;
+    margin-bottom: 12px;
+    gap: 15px;
+    border-left: 3px solid var(--gold);
+}
+
+.job-card h3 {
+    color: var(--green);
+    font-size: 21px;
+    margin: 5px 0;
+}
+
+.job-card p {
+    color: #777;
+    font-size: 11px;
+}
+
+.job-tag {
+    color: #98764b;
+    font-size: 9px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.apply-btn {
+    border: 1px solid var(--green);
+    background: transparent;
+    color: var(--green);
+    padding: 11px 18px;
+    cursor: pointer;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.apply-btn:hover {
+    background: var(--green);
+    color: white;
+}
+
+.no-jobs {
+    padding: 20px;
+    text-align: center;
+    color: #777;
+}
+
+/* HIRING PROCESS */
+
+.process {
+    background: white;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.process-card {
+    border-top: 2px solid var(--gold);
+    padding-top: 20px;
+}
+
+.process-card span {
+    color: var(--gold);
+    font-size: 25px;
+    font-family: 'Playfair Display', serif;
+}
+
+.process-card h3 {
+    color: var(--green);
+    margin: 10px 0;
+}
+
+.process-card p {
+    font-size: 12px;
+    color: #777;
+}
+
+/* CONTACT */
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    background: var(--cream);
+}
+
+.contact-details {
+    line-height: 2.2;
+    color: #666;
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #142720;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer .logo {
+    color: white;
+}
+
+footer p {
+    color: #ccc;
+    font-size: 12px;
+    margin: 20px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+/* APPLICATION FORM */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000a;
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    right: 18px;
+    top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+    border: 0;
+    background: none;
+}
+
+.modal-content h2 {
+    color: var(--green);
+    margin-bottom: 15px;
+}
+
+.modal-content input,
+.modal-content select,
+.modal-content textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 7px 0 14px;
+    border: 1px solid #ddd;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.modal-content label {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.success {
+    color: green;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 850px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .experience-grid,
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        position: relative;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+
+    .section-title {
+        font-size: 34px;
+    }
+
+    .values,
+    .destination-grid,
+    .career-benefits,
+    .contact {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-grid,
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .job-filters {
+        flex-direction: column;
+    }
+
+    .job-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .apply-btn {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <a href="#home" class="logo">
+        ELARA
+        <small>RESORTS & RETREATS</small>
+    </a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+        <a href="#careers" class="nav-btn">Join Our Team ↗</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">A DIFFERENT KIND OF GETAWAY</p>
+
+        <h1>
+            Escape Ordinary.<br>
+            <span>Experience Extraordinary.</span>
+        </h1>
+
+        <p>
+            Discover exceptional destinations, thoughtfully
+            designed stays and unforgettable hospitality
+            experiences with Elara Resorts & Retreats.
+        </p>
+
+        <a href="#destinations" class="btn">
+            EXPLORE DESTINATIONS ↗
+        </a>
+
+        <a href="#careers" class="btn btn-dark">
+            BUILD YOUR CAREER
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+    <p class="eyebrow">WELCOME TO ELARA</p>
+
+    <h2 class="section-title">
+        Where Every Stay Becomes a Story
+    </h2>
+
+    <p class="section-description">
+        At Elara, we believe hospitality is more than a
+        destination. It is about creating meaningful
+        experiences, memorable moments and a feeling
+        of belonging. Our commitment is to deliver
+        exceptional service while celebrating the
+        beauty of every destination.
+    </p>
+
+    <div class="values">
+        <div class="value">
+            <h3>Our Vision</h3>
+            <p>
+                To become a trusted hospitality brand
+                known for exceptional guest experiences.
+            </p>
+        </div>
+
+        <div class="value">
+            <h3>Our Mission</h3>
+            <p>
+                To create memorable stays through
+                personalized service and innovation.
+            </p>
+        </div>
+
+        <div class="value">
+            <h3>Our Values</h3>
+            <p>
+                Hospitality, integrity, sustainability
+                and continuous improvement.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- DESTINATIONS -->
+
+<section class="destinations" id="destinations">
+    <p class="eyebrow">DISCOVER OUR WORLD</p>
+
+    <h2 class="section-title">Our Signature Destinations</h2>
+
+    <p class="section-description">
+        Discover unique destinations designed for
+        comfort, relaxation and unforgettable experiences.
+    </p>
+
+    <div class="destination-grid">
+
+        <div class="destination">
+            <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1000&q=80" alt="Mountain retreat">
+            <div class="destination-info">
+                <h3>Mountain Retreat</h3>
+                <p>Manali, Himachal Pradesh</p>
+            </div>
+        </div>
+
+        <div class="destination">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80" alt="Coastal resort">
+            <div class="destination-info">
+                <h3>Coastal Escape</h3>
+                <p>Goa, India</p>
+            </div>
+        </div>
+
+        <div class="destination">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80" alt="Heritage retreat">
+            <div class="destination-info">
+                <h3>Heritage Palace</h3>
+                <p>Jaipur, Rajasthan</p>
+            </div>
+        </div>
+
+        <div class="destination">
+            <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1000&q=80" alt="Nature resort">
+            <div class="destination-info">
+                <h3>Nature Sanctuary</h3>
+                <p>Kerala, India</p>
+            </div>
+        </div>
+
+    </div>
+    <p style="font-size:10px;color:#888;margin-top:15px;">
+        Illustrative properties for an educational website project.
+    </p>
+</section>
+
+<!-- EXPERIENCES -->
+
+<section class="experiences" id="experiences">
+    <p class="eyebrow">THE ELARA EXPERIENCE</p>
+
+    <h2 class="section-title">Moments Worth Remembering</h2>
+
+    <div class="experience-grid">
+        <div class="experience-card">
+            <h3>Wellness</h3>
+            <p>Relax, refresh and reconnect with yourself.</p>
+        </div>
+
+        <div class="experience-card">
+            <h3>Adventure</h3>
+            <p>Discover exciting outdoor experiences.</p>
+        </div>
+
+        <div class="experience-card">
+            <h3>Fine Dining</h3>
+            <p>Enjoy memorable culinary experiences.</p>
+        </div>
+
+        <div class="experience-card">
+            <h3>Celebrations</h3>
+            <p>Make special occasions unforgettable.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CAREERS -->
+
+<section class="careers" id="careers">
+
+    <p class="eyebrow">CAREERS AT ELARA</p>
+
+    <h2 class="section-title">
+        Your Career. Your Journey. Your Elara.
+    </h2>
+
+    <p class="section-description">
+        Great experiences begin with great people.
+        Join a team that values creativity, collaboration
+        and personal growth. Build your future with us.
+    </p>
+
+    <div class="career-banner">
+        <div>
+            <p class="eyebrow">GROW WITH US</p>
+            <h2>Make Room for What's Next.</h2>
+            <p style="font-size:13px;margin-top:15px;">
+                Bring your talent. Discover your potential.
+                Create unforgettable experiences.
+            </p>
+        </div>
+    </div>
+
+    <div class="career-benefits">
+
+        <div class="benefit">
+            <h3>Learning & Development</h3>
+            <p>
+                Access professional training,
+                development programmes and
+                career advancement opportunities.
+            </p>
+        </div>
+
+        <div class="benefit">
+            <h3>Employee Wellbeing</h3>
+            <p>
+                Enjoy a supportive workplace,
+                employee benefits and a culture
+                built around respect.
+            </p>
+        </div>
+
+        <div class="benefit">
+            <h3>Career Growth</h3>
+            <p>
+                Explore opportunities across
+                departments and hospitality
+                destinations.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- JOB OPENINGS -->
+
+    <div class="jobs-heading" id="open-roles">
+        <p class="eyebrow">FIND YOUR OPPORTUNITY</p>
+        <h2 class="section-title">Current Job Openings</h2>
+        <p class="section-description">
+            Explore our opportunities and take your next
+            career step with Elara.
+        </p>
+    </div>
+
+    <div class="job-filters">
+        <input
+            type="search"
+            id="searchJob"
+            placeholder="Search job title..."
+            aria-label="Search job title"
+        >
+
+        <select id="department">
+            <option value="all">All Departments</option>
+            <option value="Human Resources">Human Resources</option>
+            <option value="Front Office">Front Office</option>
+            <option value="Operations">Operations</option>
+            <option value="Food & Beverage">Food & Beverage</option>
+            <option value="Housekeeping">Housekeeping</option>
+            <option value="Sales & Marketing">Sales & Marketing</option>
+        </select>
+
+        <select id="location">
+            <option value="all">All Locations</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Goa">Goa</option>
+            <option value="Jaipur">Jaipur</option>
+            <option value="Kerala">Kerala</option>
+            <option value="Manali">Manali</option>
+        </select>
+    </div>
+
+    <div id="jobList">
+
+        <div class="job-card" data-department="Human Resources" data-location="Mumbai">
+            <div>
+                <span class="job-tag">ELR-HR-001 | HUMAN RESOURCES</span>
+                <h3>HR Executive</h3>
+                <p>Mumbai | Full-time | 0–2 Years</p>
+            </div>
+            <button class="apply-btn" data-job="HR Executive">Apply Now ↗</button>
+        </div>
+
+        <div class="job-card" data-department="Front Office" data-location="Goa">
+            <div>
+                <span class="job-tag">ELR-FO-002 | FRONT OFFICE</span>
+                <h3>Front Office Associate</h3>
+                <p>Goa | Full-time | Fresher</p>
+            </div>
+            <button class="apply-btn" data-job="Front Office Associate">Apply Now ↗</button>
+        </div>
+
+        <div class="job-card" data-department="Front Office" data-location="Jaipur">
+            <div>
+                <span class="job-tag">ELR-FO-003 | FRONT OFFICE</span>
+                <h3>Guest Relations Executive</h3>
+                <p>Jaipur | Full-time | 0–2 Years</p>
+            </div>
+            <button class="apply-btn" data-job="Guest Relations Executive">Apply Now ↗</button>
+        </div>
+
+        <div class="job-card" data-department="Operations" data-location="Kerala">
+            <div>
+                <span class="job-tag">ELR-OP-004 | OPERATIONS</span>
+                <h3>Management Trainee – Operations</h3>
+                <p>Kerala | Full-time | Fresher</p>
+            </div>
+            <button class="apply-btn" data-job="Management Trainee – Operations">Apply Now ↗</button>
+        </div>
+
+        <div class="job-card" data-department="Food & Beverage" data-location="Goa">
+            <div>
+                <span class="job-tag">ELR-FB-005 | FOOD & BEVERAGE</span>
+                <h3>Restaurant Manager</h3>
+                <p>Goa | Full-time | 3–5 Years</p>
+            </div>
+            <button class="apply-btn" data-job="Restaurant Manager">Apply Now ↗</button>
+        </div>
+
+        <div class="job-card" data-department="Human Resources" data-location="Mumbai">
+            <div>
+                <span class="job-tag">ELR-HR-006 | HUMAN RESOURCES</span>
+                <h3>Talent Acquisition Executive</h3>
+                <p>Mumbai | Full-time | 1–3 Years</p>
+            </div>
+            <button class="apply-btn" data-job="Talent Acquisition Executive">Apply Now ↗</button>
+        </div>
+
+        <div class="job-card" data-department="Housekeeping" data-location="Manali">
+            <div>
+                <span class="job-tag">ELR-HK-007 | HOUSEKEEPING</span>
+                <h3>Housekeeping Supervisor</h3>
+                <p>Manali | Full-time | 2–4 Years</p>
+            </div>
+            <button class="apply-btn" data-job="Housekeeping Supervisor">Apply Now ↗</button>
+        </div>
+
+        <div class="job-card" data-department="Sales & Marketing" data-location="Mumbai">
+            <div>
+                <span class="job-tag">ELR-SM-008 | SALES & MARKETING</span>
+                <h3>Sales & Marketing Executive</h3>
+                <p>Mumbai | Full-time | 1–3 Years</p>
+            </div>
+            <button class="apply-btn" data-job="Sales & Marketing Executive">Apply Now ↗</button>
+        </div>
+
+    </div>
+
+    <p id="noJobs" class="no-jobs" hidden>
+        No matching jobs found. Try another search.
+    </p>
+
+    <p style="font-size:10px;color:#888;margin-top:15px;">
+        All vacancies are fictional examples for this project.
+    </p>
+
+</section>
+
+<!-- HIRING PROCESS -->
+
+<section class="process">
+    <p class="eyebrow">OUR RECRUITMENT PROCESS</p>
+    <h2 class="section-title">Your Journey Starts Here</h2>
+
+    <div class="process-grid">
+        <div class="process-card">
+            <span>01</span>
+            <h3>Apply</h3>
+            <p>Submit your application and resume.</p>
+        </div>
+
+        <div class="process-card">
+            <span>02</span>
+            <h3>Screening</h3>
+            <p>Our HR team reviews your profile.</p>
+        </div>
+
+        <div class="process-card">
+            <span>03</span>
+            <h3>Interview</h3>
+            <p>Meet our team and showcase your skills.</p>
+        </div>
+
+        <div class="process-card">
+            <span>04</span>
+            <h3>Onboarding</h3>
+            <p>Welcome to the Elara family!</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+    <div>
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-description">
+            Have questions about Elara, our destinations
+            or career opportunities? We'd love to hear from you.
+        </p>
+    </div>
+
+    <div class="contact-details">
+        <p><strong>Company:</strong> Elara Resorts & Retreats</p>
+        <p><strong>Industry:</strong> Hospitality & Tourism</p>
+        <p><strong>Location:</strong> Mumbai, Maharashtra, India</p>
+        <p><strong>Email:</strong> hello@elara.example</p>
+        <p><strong>Careers:</strong> careers@elara.example</p>
+        <p style="font-size:10px;">
+            Contact details are placeholders for this concept website.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <a href="#home" class="logo">
+        ELARA
+        <small>RESORTS & RETREATS</small>
+    </a>
+
+    <p>Escape Ordinary. Experience Extraordinary.</p>
+
+    <div class="footer-links">
+        <a href="#about">About Us</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p>© 2026 Elara Resorts & Retreats. Educational concept website.</p>
+</footer>
+
+<!-- APPLICATION MODAL -->
+
+<div class="modal" id="applicationModal">
+    <div class="modal-content">
+
+        <button class="close" id="closeModal" aria-label="Close">&times;</button>
+
+        <p class="eyebrow">CAREERS AT ELARA</p>
+        <h2>Apply Now</h2>
+
+        <form id="applicationForm">
+
+            <label>Full Name *</label>
+            <input type="text" name="name" required placeholder="Enter your name">
+
+            <label>Email Address *</label>
+            <input type="email" name="email" required placeholder="Enter your email">
+
+            <label>Mobile Number *</label>
+            <input type="tel" name="phone" required pattern="[0-9+() -]{8,16}" placeholder="Enter mobile number">
+
+            <label>Position Applied For *</label>
+            <input type="text" name="position" id="selectedJob" readonly required>
+
+            <label>Preferred Location</label>
+            <select name="location">
+                <option>Mumbai</option>
+                <option>Goa</option>
+                <option>Jaipur</option>
+                <option>Kerala</option>
+                <option>Manali</option>
+            </select>
+
+            <label>Upload Resume</label>
+            <input type="file" name="resume" accept=".pdf,.doc,.docx">
+
+            <label>Why do you want to join Elara?</label>
+            <textarea name="message" rows="3" placeholder="Tell us about yourself..."></textarea>
+
+            <label style="display:flex;gap:8px;align-items:center;font-weight:400;">
+                <input type="checkbox" required style="width:auto;margin:0;">
+                I agree to be contacted regarding this application.
+            </label>
+
+            <button type="submit" class="btn btn-dark">
+                SUBMIT APPLICATION
+            </button>
+
+        </form>
+
+        <p class="success" id="successMessage" hidden>
+            Thank you! Your demo application has been submitted.
+        </p>
+
+        <p style="font-size:10px;color:#888;margin-top:12px;">
+            Demo form only. Applications are not sent to a real company.
+        </p>
+    </div>
+</div>
+
+<script>
+
+// JOB SEARCH AND FILTER
+
+const searchInput = document.getElementById("searchJob");
+const department = document.getElementById("department");
+const locationFilter = document.getElementById("location");
+const jobCards = document.querySelectorAll(".job-card");
+const noJobs = document.getElementById("noJobs");
+
+function filterJobs() {
+    let count = 0;
+
+    jobCards.forEach(job => {
+        const title = job.querySelector("h3").textContent.toLowerCase();
+        const search = searchInput.value.toLowerCase();
+
+        const matchTitle = title.includes(search);
+        const matchDepartment =
+            department.value === "all" ||
+            job.dataset.department === department.value;
+
+        const matchLocation =
+            locationFilter.value === "all" ||
+            job.dataset.location === locationFilter.value;
+
+        const visible = matchTitle && matchDepartment && matchLocation;
+
+        job.style.display = visible ? "flex" : "none";
+
+        if (visible) count++;
+    });
+
+    noJobs.hidden = count !== 0;
+}
+
+searchInput.addEventListener("input", filterJobs);
+department.addEventListener("change", filterJobs);
+locationFilter.addEventListener("change", filterJobs);
+
+
+// APPLICATION MODAL
+
+const modal = document.getElementById("applicationModal");
+const selectedJob = document.getElementById("selectedJob");
+const form = document.getElementById("applicationForm");
+const successMessage = document.getElementById("successMessage");
+
+document.querySelectorAll(".apply-btn").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        selectedJob.value = button.dataset.job;
+        successMessage.hidden = true;
+        modal.style.display = "flex";
+
+    });
+
+});
+
+document.getElementById("closeModal").addEventListener("click", () => {
+    modal.style.display = "none";
+});
+
+modal.addEventListener("click", event => {
+    if (event.target === modal) {
+        modal.style.display = "none";
+    }
+});
+
+form.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    if (!form.reportValidity()) return;
+
+    successMessage.hidden = false;
+    form.reset();
+    selectedJob.value = "";
+
+});
+
+// Close modal with Escape key
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        modal.style.display = "none";
+    }
+});
+
+</script>
+
+</body>
+</html>
